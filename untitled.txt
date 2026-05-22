@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funngro Revamp | Teen Earning & Company Hiring Platform</title>
+  <meta name="description" content="Funngro helps teens earn money online through real projects and helps companies hire smart young talent for task-based work." />
+  <meta name="keywords" content="earn money online as a teen, teen freelancing India, hire teen talent, youth earning app, Funngro revamp" />
+  <style>
+    :root{
+      --bg:#071a1c;
+      --card:#0f2a2d;
+      --card2:#123337;
+      --text:#eaf7f5;
+      --muted:#b6ccca;
+      --green:#38d27b;
+      --green2:#24b967;
+      --line:#234549;
+      --accent:#7ef0b1;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:linear-gradient(180deg,#041214 0%, #071a1c 100%);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{
+      width:min(1100px,92%);
+      margin:auto;
+    }
+    header{
+      position:sticky;
+      top:0;
+      z-index:10;
+      backdrop-filter:blur(10px);
+      background:rgba(4,18,20,.8);
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:14px 0;
+      gap:16px;
+    }
+    .brand{
+      font-size:1.25rem;
+      font-weight:700;
+      color:var(--accent);
+      letter-spacing:.3px;
+    }
+    .menu{
+      display:flex;
+      gap:18px;
+      flex-wrap:wrap;
+      color:var(--muted);
+      font-size:.95rem;
+    }
+    .hero{
+      padding:72px 0 36px;
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:28px;
+      align-items:center;
+    }
+    .hero h1{
+      font-size:clamp(2rem,4vw,4rem);
+      line-height:1.1;
+      margin:0 0 14px;
+    }
+    .hero p{
+      color:var(--muted);
+      font-size:1.05rem;
+      margin:0 0 22px;
+      max-width:56ch;
+    }
+    .buttons{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-block;
+      padding:12px 20px;
+      border-radius:999px;
+      font-weight:700;
+      border:1px solid transparent;
+    }
+    .btn-primary{
+      background:linear-gradient(135deg,var(--green),var(--green2));
+      color:#02210f;
+    }
+    .btn-secondary{
+      border-color:var(--line);
+      color:var(--text);
+      background:rgba(255,255,255,.02);
+    }
+    .hero-card{
+      background:linear-gradient(180deg,var(--card),var(--card2));
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:24px;
+      padding:24px;
+      box-shadow:0 16px 40px rgba(0,0,0,.25);
+    }
+    .hero-card h3{
+      margin:0 0 8px;
+      font-size:1.2rem;
+    }
+    .stat-grid{
+      display:grid;
+      gap:12px;
+      margin-top:18px;
+    }
+    .stat{
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.05);
+      border-radius:16px;
+      padding:14px;
+      color:var(--muted);
+    }
+    section{
+      padding:28px 0;
+    }
+    .section-title{
+      font-size:1.7rem;
+      margin:0 0 18px;
+    }
+    .grid-3{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:16px;
+    }
+    .card{
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:20px;
+      padding:20px;
+    }
+    .card h3,.card h4{
+      margin:0 0 10px;
+    }
+    .card p,.card li{
+      color:var(--muted);
+    }
+    ol,ul{padding-left:18px;margin:0}
+    .pill{
+      display:inline-block;
+      padding:6px 12px;
+      border-radius:999px;
+      background:rgba(56,210,123,.12);
+      color:var(--accent);
+      font-size:.88rem;
+      margin-bottom:10px;
+    }
+    .timeline{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+    }
+    .step{
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:18px;
+      padding:18px;
+    }
+    .step .num{
+      width:34px;
+      height:34px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg,var(--green),var(--green2));
+      color:#03210f;
+      font-weight:800;
+      margin-bottom:10px;
+    }
+    footer{
+      padding:30px 0 50px;
+      color:var(--muted);
+      border-top:1px solid rgba(255,255,255,.06);
+      margin-top:20px;
+    }
+    .page-link{
+      color:var(--accent);
+      font-weight:700;
+    }
+    @media (max-width:900px){
+      .hero,.grid-3,.grid-2,.timeline{grid-template-columns:1fr}
+      .nav{flex-direction:column;align-items:flex-start}
+      .hero{padding-top:42px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Funngro Revamp</div>
+      <nav class="menu">
+        <a href="#teen">Teen Page</a>
+        <a href="#company">Company Page</a>
+        <a href="#features">Features</a>
+        <a href="#process">Process</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill">SEO-Friendly 2-Page Website</span>
+        <h1>Earn with real companies. Hire smart teen talent.</h1>
+        <p>
+          This revamp presents Funngro as a youth earning platform for teens and a project-based hiring platform for companies.
+          The design focuses on clarity, trust, and conversion.
+        </p>
+        <div class="buttons">
+          <a href="#teen" class="btn btn-primary">Explore Teen Page</a>
+          <a href="#company" class="btn btn-secondary">Explore Company Page</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Why Funngro Works</h3>
+        <p>Funngro connects young users with real tasks and companies with motivated talent.</p>
+        <div class="stat-grid">
+          <div class="stat">Teen-friendly earning journey</div>
+          <div class="stat">Project-based work with real brands</div>
+          <div class="stat">Simple, mobile-first, and trustworthy</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="teen">
+      <h2 class="section-title">Teen Page</h2>
+      <div class="grid-2">
+        <div class="card">
+          <span class="pill">SEO Title</span>
+          <h3>Earn Money Online as a Teen</h3>
+          <p>
+            Join Funngro to discover real projects, build confidence, and start your earning journey with guided tasks.
+          </p>
+          <p><strong>Meta description:</strong> Earn money online as a teen with real projects, skill-building tasks, and brand opportunities on Funngro.</p>
+        </div>
+        <div class="card">
+          <span class="pill">Hero Copy</span>
+          <h3>Earn Real Money with Real Companies</h3>
+          <p>Start small, learn fast, and get paid for completing simple project-based work.</p>
+          <div class="buttons">
+            <a href="#" class="btn btn-primary">Join as Teenlancer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="company">
+      <h2 class="section-title">Company Page</h2>
+      <div class="grid-2">
+        <div class="card">
+          <span class="pill">SEO Title</span>
+          <h3>Hire Smart Teen Talent for Projects</h3>
+          <p>
+            Post work, get matched with motivated teen talent, and receive fast project delivery for simple business tasks.
+          </p>
+          <p><strong>Meta description:</strong> Hire smart teens for content, research, and task-based projects through a safe, easy-to-use Funngro platform.</p>
+        </div>
+        <div class="card">
+          <span class="pill">Hero Copy</span>
+          <h3>Smart Teens for Smart Companies</h3>
+          <p>Get fresh ideas, quick execution, and young talent ready for real work.</p>
+          <div class="buttons">
+            <a href="#" class="btn btn-primary">Post a Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title">Core Features</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Real Projects</h3>
+          <p>Work with actual companies and complete meaningful tasks.</p>
+        </div>
+        <div class="card">
+          <h3>Skill Building</h3>
+          <p>Improve communication, confidence, and problem-solving.</p>
+        </div>
+        <div class="card">
+          <h3>Trust & Safety</h3>
+          <p>Build a platform that feels simple, safe, and guided.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <h2 class="section-title">How It Works</h2>
+      <div class="timeline">
+        <div class="step">
+          <div class="num">1</div>
+          <h4>Sign Up</h4>
+          <p>Create your profile as a teen or company.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h4>Match</h4>
+          <p>Browse projects or post requirements.
